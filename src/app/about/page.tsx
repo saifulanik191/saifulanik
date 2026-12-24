@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import AboutSaiful from "@/components/about/AboutSaiful";
 import { createMetadata } from "@/lib/seo/metadata";
+import CreativeWork from "@/components/about/CreativeWork";
 
 export const metadata: Metadata = createMetadata({
   title: {
@@ -22,6 +23,7 @@ export default function AboutPage() {
   return (
     <main>
       <AboutSaiful />
+      <CreativeWork />
     </main>
   );
 }
