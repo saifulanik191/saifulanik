@@ -19,8 +19,8 @@ const HOME_PROJECT_LIMIT = 6;
  * Selected Work — tabbed six-project home grid (3 columns × 2 rows on desktop).
  *
  * WordPress and Next.js tabs filter the cards by category. Cards share the
- * ProjectCard design: screenshot on top with the category badge, and a
- * soft-green panel with title, summary, tech tags and a "View Details" button
+ * ProjectCard design: screenshot on top, and a soft-green panel with the
+ * title + category badge, summary, tech tags and a "View Details" button
  * that opens the project dialog. "View All Projects" links to /portfolio.
  *
  * Both tab panels stay in the DOM (inactive one uses `hidden`) so the project

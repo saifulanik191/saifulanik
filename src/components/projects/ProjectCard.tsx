@@ -10,8 +10,9 @@ type ProjectCardProps = {
 };
 
 /**
- * Project card — screenshot on top, then title, summary, tech tags and a
- * full-width "View details" button on a soft green panel.
+ * Project card — screenshot on top, then title with the category badge beside
+ * it, summary, tech tags and a full-width "View details" button on a soft
+ * green panel.
  *
  * Shared by the six-card Selected Work grid on the home page and the full
  * /portfolio listing.
@@ -27,14 +28,14 @@ export default function ProjectCard({ project, onOpen }: ProjectCardProps) {
           sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 31vw"
           className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.035] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
         />
-        <span className="absolute top-3.5 left-3.5 z-10 rounded-full bg-highlight px-3 py-1 text-[10px] leading-[1.4] font-bold tracking-[0.1em] text-highlight-foreground uppercase shadow-sm">
-          {project.badge}
-        </span>
       </div>
 
       <div className="flex flex-1 flex-col gap-3 bg-brand-green-soft bg-[radial-gradient(circle_at_top_right,color-mix(in_srgb,var(--color-brand-green)_12%,transparent),transparent_60%)] p-5">
-        <h3 className="m-0 text-[1.08rem] leading-snug font-bold tracking-[-0.02em] text-foreground">
-          {project.title}
+        <h3 className="m-0 flex flex-wrap items-center gap-x-2 gap-y-1 text-[1.08rem] leading-snug font-bold tracking-[-0.02em] text-foreground">
+          <span>{project.title}</span>
+          <span className="inline-flex shrink-0 items-center rounded-full border border-highlight/20 bg-highlight px-2 py-0.5 text-[9.5px] leading-[1.5] font-bold tracking-[0.08em] text-highlight-foreground uppercase">
+            {project.badge}
+          </span>
         </h3>
 
         <p className="m-0 line-clamp-3 text-[13px] leading-6 text-muted-foreground">

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import AboutMe from "@/components/home/AboutMe";
 import Banner from "@/components/home/Banner";
+import Contact from "@/components/home/Contact";
 import Projects from "@/components/home/Projects";
 import Skills from "@/components/home/Skills";
 import Workingprocess from "@/components/home/Workingprocess";
@@ -29,6 +30,7 @@ export default function Home() {
       <Workingprocess />
       <Projects />
       <Education />
+      <Contact />
     </main>
   );
 }

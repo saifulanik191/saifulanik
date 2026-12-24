@@ -1,4 +1,33 @@
 import Image from "next/image";
+import {
+  FaGithub,
+  FaLinkedinIn,
+  FaFacebookF,
+  FaInstagram,
+} from "react-icons/fa";
+
+const socialLinks = [
+  {
+    name: "GitHub",
+    href: "https://github.com/saifulanik191",
+    icon: FaGithub,
+  },
+  {
+    name: "LinkedIn",
+    href: "https://www.linkedin.com/",
+    icon: FaLinkedinIn,
+  },
+  {
+    name: "Facebook",
+    href: "https://www.facebook.com/",
+    icon: FaFacebookF,
+  },
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/",
+    icon: FaInstagram,
+  },
+];
 
 export default function Banner() {
   return (
@@ -10,14 +39,14 @@ export default function Banner() {
         {/* Hero Content */}
         <div className="relative">
           <p className="mb-6 text-[10px] font-bold tracking-[2px] text-primary uppercase sm:text-xs">
-            WordPress Website Designer · Dhaka, BD
+            Website Designer and Developer · Dhaka, BD
           </p>
 
           <h1
             id="hero-title"
-            className="max-w-2xl text-4xl leading-[1.12] font-bold tracking-[-2px] text-foreground sm:text-5xl lg:text-6xl xl:text-7xl"
+            className="max-w-4xl text-4xl leading-[1.12] font-bold tracking-[-2px] text-foreground sm:text-5xl lg:text-6xl xl:text-[68px]"
           >
-            Web experiences
+            Designer & developer
             <br />
             <span className="font-display font-normal italic">
               with a clear reason
@@ -27,9 +56,9 @@ export default function Banner() {
           </h1>
 
           <p className="mt-8 max-w-lg text-sm leading-7 text-muted-foreground sm:text-base sm:leading-8">
-            I design and develop WordPress websites that make complex services
-            easier to understand, products easier to find, and the next step
-            obvious.
+            Build modern WordPress websites and web applications using React and
+            Next.js, combining frontend design with backend functionality to
+            solve real-world business problems.
           </p>
 
           {/* Hero Actions */}
@@ -38,8 +67,8 @@ export default function Banner() {
               href="#work"
               className="inline-flex items-center gap-8 bg-primary px-6 py-4 text-xs font-bold text-primary-foreground transition-all duration-300 hover:bg-primary/90"
             >
-              Explore selected work
-              <span className="text-lg">↓</span>
+              Explore My Work
+              <span className="text-lg ">↓</span>
             </a>
 
             <a
@@ -48,10 +77,35 @@ export default function Banner() {
               className="group inline-flex items-center gap-2 border-b border-foreground pb-2 text-xs font-bold text-foreground transition-colors hover:border-primary hover:text-primary"
             >
               Download CV
-              <span className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
+              <span className=" text-red-600 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
                 ↗
               </span>
             </a>
+          </div>
+
+          {/* Social Media Links */}
+          <div className="mt-7 flex items-center gap-4">
+            {/* <span className="text-[12px] font-bold tracking-[1.5px] text-[#000000] uppercase">
+              Follow
+            </span> */}
+
+            {socialLinks.map((social) => {
+              const Icon = social.icon;
+
+              return (
+                <a
+                  key={social.name}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={social.name}
+                  title={social.name}
+                  className="flex size-8 items-center justify-center border border-border text-[#447A60] transition-all duration-300 hover:border-primary hover:bg-primary hover:text-primary-foreground"
+                >
+                  <Icon size={14} />
+                </a>
+              );
+            })}
           </div>
         </div>
 
@@ -77,18 +131,17 @@ export default function Banner() {
           </div>
 
           {/* Vertical Label */}
-          <p className="absolute top-1/2 -left-10 hidden -translate-y-1/2 -rotate-90 text-[9px] font-bold tracking-[2px] text-foreground uppercase xl:block">
+          <p className="absolute top-1/2 -left-30 hidden -translate-y-1/2 -rotate-90 text-[10px] font-bold tracking-[2px] text-red-600 uppercase xl:block">
             Design · Build · Refine
           </p>
 
           {/* Hero Note */}
           <div className="absolute -bottom-4 -left-4 flex flex-col gap-2 bg-primary px-5 py-4 text-primary-foreground sm:-left-8 sm:px-7 sm:py-5">
-            <strong className="text-[10px] tracking-wider">01 / 03</strong>
+            <strong className="text-[10px] tracking-wider">01 / 02</strong>
 
             <span className="text-xs leading-5 font-medium">
-              Built around
-              <br />
-              real-world use
+              - Design · Build · Refine
+              <br />- Find · Think · Solve
             </span>
           </div>
         </div>

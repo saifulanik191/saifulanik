@@ -90,7 +90,7 @@ export default function Education() {
             <div className="relative mt-[clamp(26px,3.2vw,38px)] w-full max-w-[440px] after:absolute after:-right-[10px] after:bottom-[clamp(40px,5vw,68px)] after:h-[clamp(52px,5.2vw,68px)] after:w-[10px] after:bg-[color-mix(in_srgb,var(--highlight)_84%,transparent)] after:content-['']">
               <div className="relative h-[clamp(320px,36vw,500px)] w-full overflow-hidden bg-brand-forest">
                 <Image
-                  src="/images/man-working-at-home-office-back-view-768x512.jpg"
+                  src="/images/saifulanik.png"
                   alt="Person working at a desk in a home office, seen from behind"
                   fill
                   sizes="(max-width: 899px) 92vw, 38vw"
@@ -138,7 +138,7 @@ export default function Education() {
             </article>
 
             <article
-              className={`${cardBase} min-[900px]:z-[2] bg-brand-forest text-brand-white shadow-[0_28px_56px_-38px_color-mix(in_srgb,var(--color-brand-black)_70%,transparent)] before:bg-brand-red-light`}
+              className={`${cardBase} min-[900px]:z-[2]  bg-brand-green text-brand-white shadow-[0_28px_56px_-38px_color-mix(in_srgb,var(--color-brand-black)_70%,transparent)] before:bg-brand-red`}
               aria-labelledby="resume-experience-title"
             >
               <h3 id="resume-experience-title" className={cardTitleClass}>

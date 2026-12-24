@@ -26,7 +26,7 @@ export default function Navbar() {
           aria-label="Saiful Anik - Home"
         >
           {/* Brand Logo */}
-          <span className="grid size-10 place-items-center rounded-full border border-border bg-white font-serif text-base italic text-primary transition-all duration-300 group-hover:border-primary group-hover:bg-primary group-hover:text-white">
+          <span className="grid size-10 place-items-center rounded-full border border-border bg-primary text-white font-serif text-base italic text-primary transition-all duration-300 group-hover:border-primary group-hover:bg-primary group-hover:text-white">
             SA
           </span>
 
